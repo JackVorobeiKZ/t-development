@@ -19,7 +19,12 @@
     ],
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
-    "brandColor": "#27C9B8"
+    "brandColor": "#168675",
+    "websiteURL": "https://github.com/JackVorobeiKZ/t-development",
+    "supportURL": "https://github.com/JackVorobeiKZ/t-development/blob/main/docs/SUPPORT.md",
+    "privacyPolicyURL": "https://github.com/JackVorobeiKZ/t-development/blob/main/docs/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/JackVorobeiKZ/t-development/blob/main/docs/TERMS.md",
+    "capabilities": [],
+    "brandColorDark": "#27C9B8"
   }
 }
-

@@ -21,25 +21,33 @@
         ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
-        "brandColor": "#27C9B8"
+        "brandColor": "#168675",
+        "websiteURL": "https://github.com/JackVorobeiKZ/t-development",
+        "supportURL": "https://github.com/JackVorobeiKZ/t-development/blob/main/docs/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/JackVorobeiKZ/t-development/blob/main/docs/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/JackVorobeiKZ/t-development/blob/main/docs/TERMS.md",
+        "capabilities": [],
+        "brandColorDark": "#27C9B8"
       },
       "review": {
         "prompts": [
           "Use T-DEVELOPMENT to plan a safe update to an existing Windows project. No code changes yet.",
           "Review a candidate release against its approved scope; list evidence and NOT TESTED items.",
           "Propose a reversible versioned folder structure and archive policy that preserves the working release."
-        ]
+        ],
+        "commerce": false,
+        "commerce_description": "Free MIT-licensed instructional skills. No purchases, payments, or commercial transactions in the plugin."
       },
       "publication": {
         "release_notes": "Initial public bilingual adaptation: ten instructional skills, private project details generalized, no executable hooks or MCP servers.",
         "translations": {
-          "ru": {
-            "shortDescription": "Безопасная разработка",
-            "longDescription": "Поэтапное проектирование, требования, контроль качества, защита рабочих версий, тесты, безопасные релизы и приёмка владельцем. Десять навыков, без собственного сервера и исполняемых компонентов."
+          "ru-RU": {
+            "subtitle": "Безопасная разработка",
+            "description": "Поэтапное проектирование, требования, контроль качества, защита рабочих версий, тесты, безопасные релизы и приёмка владельцем. Десять навыков, без собственного сервера и исполняемых компонентов."
           }
-        }
+        },
+        "countries": []
       }
     }
   }
 }
-
