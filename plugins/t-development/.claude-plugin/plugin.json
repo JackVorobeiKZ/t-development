@@ -1,0 +1,10 @@
+{
+  "name": "t-development",
+  "version": "1.6.1",
+  "description": "A bilingual skills-only workflow for scoped software development, design locks, quality gates, regression tests, safe releases and owner approval.",
+  "author": {
+    "name": "JackVorobeiKZ"
+  },
+  "skills": "./skills"
+}
+

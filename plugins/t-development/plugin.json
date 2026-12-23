@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "t-development",
+  "version": "1.6.1",
+  "description": "A bilingual skills-only workflow for scoped software development, design locks, quality gates, regression tests, safe releases and owner approval.",
+  "author": {
+    "name": "JackVorobeiKZ"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "T-DEVELOPMENT",
+        "shortDescription": "Safe staged development",
+        "longDescription": "A bilingual skill-only workflow for software projects. Plan approved stages, protect working versions and user data, evaluate tools and licenses, run evidence-based audits, and prepare safe releases. Includes ten skills for design, specifications, model use, Windows testing, controlled cleanup, commercial licensing and Store readiness. The plugin supplies guidance only: it does not itself install programs, execute tests, create agents, access accounts, or publish software; host tools and permissions govern actions.",
+        "developerName": "JackVorobeiKZ",
+        "category": "Developer Tools",
+        "defaultPrompt": [
+          "Plan one safe, approved software development stage.",
+          "Audit this bugfix against the approved requirements.",
+          "Prepare a Windows release checklist with rollback."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#27C9B8"
+      },
+      "review": {
+        "prompts": [
+          "Use T-DEVELOPMENT to plan a safe update to an existing Windows project. No code changes yet.",
+          "Review a candidate release against its approved scope; list evidence and NOT TESTED items.",
+          "Propose a reversible versioned folder structure and archive policy that preserves the working release."
+        ]
+      },
+      "publication": {
+        "release_notes": "Initial public bilingual adaptation: ten instructional skills, private project details generalized, no executable hooks or MCP servers.",
+        "translations": {
+          "ru": {
+            "shortDescription": "Безопасная разработка",
+            "longDescription": "Поэтапное проектирование, требования, контроль качества, защита рабочих версий, тесты, безопасные релизы и приёмка владельцем. Десять навыков, без собственного сервера и исполняемых компонентов."
+          }
+        }
+      }
+    }
+  }
+}
+

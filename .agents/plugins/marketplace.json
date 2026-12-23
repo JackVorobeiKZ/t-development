@@ -1,0 +1,20 @@
+{
+  "name": "t-development-marketplace",
+  "interface": {
+    "displayName": "T-DEVELOPMENT Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "t-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/t-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

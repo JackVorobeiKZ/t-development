@@ -1,0 +1,14 @@
+{
+  "name": "t-development-marketplace",
+  "owner": {
+    "name": "JackVorobeiKZ"
+  },
+  "plugins": [
+    {
+      "name": "t-development",
+      "source": "./plugins/t-development",
+      "description": "A bilingual skills-only workflow for scoped software development, design locks, quality gates, regression tests, safe releases and owner approval.",
+      "version": "1.6.1"
+    }
+  ]
+}
